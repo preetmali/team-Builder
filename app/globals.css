@@ -1,0 +1,232 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+.theme-main {
+  --c-on-background: 19 27 46;
+  --c-error: 186 26 26;
+  --c-surface-container: 234 237 255;
+  --c-on-surface: 19 27 46;
+  --c-secondary-container: 108 248 187;
+  --c-on-secondary: 255 255 255;
+  --c-surface-container-lowest: 255 255 255;
+  --c-on-surface-variant: 70 69 85;
+  --c-surface-container-highest: 218 226 253;
+  --c-surface-variant: 218 226 253;
+  --c-on-tertiary-fixed: 42 23 0;
+  --c-secondary-fixed-dim: 78 222 163;
+  --c-primary: 53 37 205;
+  --c-secondary: 0 108 73;
+  --c-surface-tint: 77 68 227;
+  --c-primary-container: 79 70 229;
+  --c-on-primary-fixed-variant: 51 35 204;
+  --c-on-primary: 255 255 255;
+  --c-on-tertiary-container: 255 212 164;
+  --c-background: 250 248 255;
+  --c-on-error: 255 255 255;
+  --c-surface-dim: 210 217 244;
+  --c-primary-fixed-dim: 195 192 255;
+  --c-surface: 250 248 255;
+  --c-inverse-on-surface: 238 240 255;
+  --c-outline-variant: 199 196 216;
+  --c-on-secondary-fixed-variant: 0 82 54;
+  --c-on-primary-fixed: 15 0 105;
+  --c-inverse-primary: 195 192 255;
+  --c-tertiary-container: 136 85 0;
+  --c-inverse-surface: 40 48 68;
+  --c-tertiary-fixed-dim: 255 185 95;
+  --c-on-secondary-container: 0 113 77;
+  --c-primary-fixed: 226 223 255;
+  --c-on-secondary-fixed: 0 33 19;
+  --c-tertiary-fixed: 255 221 184;
+  --c-on-tertiary-fixed-variant: 101 62 0;
+  --c-surface-container-high: 226 231 255;
+  --c-tertiary: 104 64 0;
+  --c-on-tertiary: 255 255 255;
+  --c-surface-bright: 250 248 255;
+  --c-error-container: 255 218 214;
+  --c-surface-container-low: 242 243 255;
+  --c-outline: 119 117 135;
+  --c-on-error-container: 147 0 10;
+  --c-secondary-fixed: 111 251 190;
+  --c-on-primary-container: 218 215 255;
+  --c-primary-hover: 67 56 202;
+  --c-primary-soft: 238 242 255;
+  --c-lavender: 250 248 255;
+  --c-text-main: 15 23 42;
+  --c-text-secondary: 71 85 105;
+  --c-text-muted: 100 116 139;
+  --c-border-subtle: 226 232 240;
+  --c-success: 16 185 129;
+  --c-danger: 239 68 68;
+  --c-success-soft: 220 252 231;
+  --c-success-text: 22 101 52;
+  --c-warning: 217 119 6;
+  --c-warning-soft: 254 243 199;
+  --c-warning-text: 146 64 14;
+  --c-secondary-soft: 239 246 255;
+  --c-code-bg: 15 23 42;
+  --c-nav-active-bg: 219 234 254;
+  --c-nav-active-text: 30 58 138;
+  --c-nav-text: 100 116 139;
+  --c-nav-hover-text: 30 41 59;
+  --c-nav-hover-bg: 248 250 252;
+}
+
+.theme-auth {
+  --c-primary: 79 70 229;
+  --c-primary-hover: 67 56 202;
+  --c-lavender: 250 248 255;
+  --c-surface: 255 255 255;
+  --c-text-main: 15 23 42;
+  --c-text-secondary: 71 85 105;
+  --c-text-muted: 100 116 139;
+  --c-border-subtle: 226 232 240;
+  --c-success: 16 185 129;
+  --c-danger: 239 68 68;
+}
+
+.theme-chat {
+  --c-primary: 30 58 138;
+  --c-primary-hover: 23 37 84;
+  --c-background: 248 250 252;
+  --c-secondary: 219 234 254;
+  --c-secondary-soft: 239 246 255;
+  --c-text-main: 30 41 59;
+  --c-text-muted: 100 116 139;
+  --c-border-subtle: 226 232 240;
+  --c-surface: 255 255 255;
+  --c-success: 22 163 74;
+  --c-code-bg: 15 23 42;
+}
+
+.theme-feedback {
+  --c-primary: 79 70 229;
+  --c-primary-hover: 67 56 202;
+  --c-primary-soft: 238 242 255;
+  --c-lavender: 250 248 255;
+  --c-surface: 255 255 255;
+  --c-surface-dim: 248 250 252;
+  --c-text-main: 15 23 42;
+  --c-text-secondary: 71 85 105;
+  --c-text-muted: 100 116 139;
+  --c-border-subtle: 226 232 240;
+  --c-success: 22 163 74;
+  --c-success-soft: 220 252 231;
+  --c-success-text: 22 101 52;
+  --c-warning: 217 119 6;
+  --c-warning-soft: 254 243 199;
+  --c-warning-text: 146 64 14;
+  --c-danger: 220 38 38;
+  --c-nav-active-bg: 219 234 254;
+  --c-nav-active-text: 30 58 138;
+  --c-nav-text: 100 116 139;
+  --c-nav-hover-text: 30 41 59;
+  --c-nav-hover-bg: 248 250 252;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #faf8ff;
+    font-family: Inter, "Plus Jakarta Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.theme-main,
+.theme-chat,
+.theme-feedback,
+.theme-auth {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.theme-main {
+  background-color: rgb(var(--c-surface));
+  color: rgb(var(--c-on-surface));
+}
+
+.theme-auth {
+  background-color: rgb(var(--c-surface));
+  color: rgb(var(--c-text-main));
+}
+
+.theme-chat {
+  background-color: rgb(var(--c-background));
+  color: rgb(var(--c-text-main));
+}
+
+.theme-feedback {
+  background-color: rgb(var(--c-lavender));
+  color: rgb(var(--c-text-main));
+}
+
+.theme-main ::-webkit-scrollbar {
+  display: none;
+}
+
+.theme-main * {
+  scrollbar-width: none;
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
